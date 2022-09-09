@@ -19,10 +19,11 @@ The calculator app is an app used to do basic mathematics operations on your and
 Let's say you bought a cup of coffee and a sandwich at your local cafe and you want to tell how much you've spent, just open your calculator app in the steps mentioned above and then:
 
 1. Enter the price of coffee
-2. Click on the icon below to add
+2. Click on the icon below to add:
+![Sum icon](https://github.com/OxWordz/what-is-a-calculator-app-on-my-phone-/blob/main/Screenshot_20220909-181528_Calculator~2.jpg)
 
-
-
+3. After clicking the icon, enter the price of your sandwich
+4. Then click this icon next:
 
 
 
