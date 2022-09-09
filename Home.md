@@ -24,6 +24,8 @@ Let's say you bought a cup of coffee and a sandwich at your local cafe and you w
 
 3. After clicking the icon, enter the price of your sandwich
 4. Then click this icon next:
-
+![Equality icon](https://github.com/OxWordz/what-is-a-calculator-app-on-my-phone-/blob/main/Screenshot_20220909-181528_Calculator~3.jpg)
+5. After doing that, the number you're seeing is the amount you've spent at the cafe
+6. Pay up and proceed to enjoy your coffee and sandwich!
 
 
