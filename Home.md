@@ -12,5 +12,17 @@ The calculator app is an app used to do basic mathematics operations on your and
 
 4. Click on it 
 5. The next image you see should look like this:
+![Calculator image](https://github.com/OxWordz/what-is-a-calculator-app-on-my-phone-/blob/main/Screenshot_20220909-181528_Calculator.jpg)
+
+## how to add prices on the calculator app
+
+Let's say you bought a cup of coffee and a sandwich at your local cafe and you want to tell how much you've spent, just open your calculator app in the steps mentioned above and then:
+
+1. Enter the price of coffee
+2. Click on the icon below to add
+
+
+
+
 
 
