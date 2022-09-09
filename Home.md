@@ -8,4 +8,9 @@ The calculator app is an app used to do basic mathematics operations on your and
 1. Click the menu of your android phone
 2. You would see all the apps you have in them
 3. Scroll past all the other apps until you see the app with this icon:
+![Calculator icon](https://github.com/OxWordz/what-is-a-calculator-app-on-my-phone-/blob/main/Screenshot_20220909-181535_One%20UI%20Home~2.jpg)
+
+4. Click on it 
+5. The next image you see should look like this:
+
 
