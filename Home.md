@@ -1,9 +1,19 @@
-# What is the calculator app? 
+# Table Of Content
+1. [Definition of calculator app](#what-is-the-calculator-app)
+
+2. [How to find calculator app on Android phone](#how-do-you-find-it?)
+
+3. [Find out how much you spent at the cafe](#how-to-add-prices-on-the-calculator-app)
+
+
+
+
+## What is the calculator app? 
 ## definition
 
 The calculator app is an app used to do basic mathematics operations on your android phone 
 
-## how do you find it? 
+##  how do you find it? 
 
 1. Click the menu of your android phone
 2. You would see all the apps you have in them
